@@ -1,0 +1,6 @@
+<!-- OneTrust Cookies Consent Notice start for ideayabiostage.prod.acquia-sites.com -->
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"  type="text/javascript" charset="UTF-8" data-domain-script="019e1d9b-dcce-75d4-bfc2-f9b2c143697a" ></script>
+<script type="text/javascript">
+function OptanonWrapper() { }
+</script>
+<!-- OneTrust Cookies Consent Notice end for ideayabiostage.prod.acquia-sites.com -->
